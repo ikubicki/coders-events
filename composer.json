@@ -1,0 +1,19 @@
+{
+    "name": "coders/events",
+    "description": "Publish. Subscribe. Regret.",
+    "version": "0.1.0",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Coders\\Events\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Irek Kubicki",
+            "email": "irek@ixdude.com"
+        }
+    ],
+    "require": {}
+}
